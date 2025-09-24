@@ -1,0 +1,47 @@
+# VPC Module Variables
+
+variable "project_name" {
+  description = "Project name for resource naming"
+  type        = string
+}
+
+variable "region_name" {
+  description = "Region name for resource naming"
+  type        = string
+}
+
+variable "aws_region" {
+  description = "AWS region"
+  type        = string
+}
+
+variable "vpc_cidr" {
+  description = "CIDR block for VPC"
+  type        = string
+}
+
+variable "public_subnet_cidrs" {
+  description = "CIDR blocks for public subnets"
+  type        = list(string)
+}
+
+variable "public_subnet_azs" {
+  description = "Availability zones for public subnets"
+  type        = list(string)
+}
+
+variable "private_subnet_cidrs" {
+  description = "CIDR blocks for private subnets"
+  type        = list(string)
+}
+
+variable "private_subnet_azs" {
+  description = "Availability zones for private subnets"
+  type        = list(string)
+}
+
+variable "common_tags" {
+  description = "Common tags to apply to all resources"
+  type        = map(string)
+  default     = {}
+}
